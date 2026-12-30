@@ -23,43 +23,86 @@
 
 I'm finishing my MSc in Computer Science and Engineering at Instituto Superior Técnico.
 
+I work on distributed systems and network security. I also like building game agents. At least they play better than I do.
+
 ## ~/selected-work
 
 ### Machine learning & AI
 
-- [DuoMon](https://github.com/jorgeflmendes/duomon) - two agents coordinating moves in Pokémon Showdown battles.
-- [Culinary Authorship Ensemble](https://github.com/jorgeflmendes/culinary-authorship-ensemble) - recipe author classification using stacked NLP models.
-- [Quintropy](https://github.com/jorgeflmendes/quintropy) - Bayesian Wordle solver with a playable browser version ([demo](https://jorgeflmendes.github.io/quintropy/)).
+- [DestrunfAI](https://github.com/jorgeflmendes/destrunfai) - a Rust engine for Portuguese Sueca. The Human model ranked first by Elo among 24 agents in a [55,200-game tournament](https://github.com/jorgeflmendes/destrunfai/blob/main/results/full.md). [Live advisor](https://jorgeflmendes.github.io/destrunfai/)
+- [DuoMon](https://github.com/jorgeflmendes/duomon) - two agents share their intended moves in Pokémon Showdown battles. They won 85% of 500 local battles with fixed ally teams and 69% of 500 with random ally teams.
+- [Quintropy](https://github.com/jorgeflmendes/quintropy) - a Bayesian Wordle solver. It solved all 104 puzzles in the benchmark, averaging 3.08 guesses. [Demo](https://jorgeflmendes.github.io/quintropy/)
 
 ### Systems & tools
 
-- [DepChain](https://github.com/jorgeflmendes/depchain) - permissioned blockchain with Byzantine fault tolerant consensus and EVM execution.
-- [OpenDraft](https://github.com/jorgeflmendes/opendraft) - LaTeX editor that compiles and saves projects in the browser ([demo](https://jorgeflmendes.github.io/opendraft/)).
-- [OpenTales](https://github.com/jorgeflmendes/opentales) - local audio production engine with a timeline language and reproducible mixing.
+- [DepChain](https://github.com/jorgeflmendes/depchain) - a permissioned blockchain in Java. Replicas agree on block order using a HotStuff-inspired protocol and execute transactions on the EVM.
+- [OpenDraft](https://github.com/jorgeflmendes/opendraft) - a LaTeX editor that compiles documents in the browser with WebAssembly and saves projects locally. [Demo](https://jorgeflmendes.github.io/opendraft/)
 
 ### Security & networks
 
-- [Hackergram Web Security Lab](https://github.com/jorgeflmendes/hackergram-web-security-lab) - vulnerable and hardened web apps for testing common attacks in an isolated lab.
-- SAAR labs: [AAA](https://github.com/jorgeflmendes/tacacs-8021x-aaa-lab) · [IPSec & DMVPN](https://github.com/jorgeflmendes/ipsec-dmvpn-security-lab) · [Firewalls & DoS](https://github.com/jorgeflmendes/cisco-zbpf-firewall-dos-lab) · [BGP/MPLS](https://github.com/jorgeflmendes/bgp-mpls-l3vpn-lab) · [Container networking](https://github.com/jorgeflmendes/docker-network-containers-lab).
+- [LabFoundry](https://github.com/jorgeflmendes/labfoundry) - runs real applications in GNS3 labs to generate realistic network traffic and exports packet captures for network forensics.
+- [Hackergram](https://github.com/jorgeflmendes/hackergram-web-security-lab) - a web security lab with two versions of the same application so you can test each vulnerability before and after the fix.
+
+## ~/more-projects
 
 <details>
-  <summary><b>$ ls ~/more-projects</b></summary>
-  <br />
+  <summary><b>Machine learning &amp; search</b></summary>
 
-  - [UDF Compiler](https://github.com/jorgeflmendes/udf-compiler) - C++20 compiler with semantic analysis and code generation.
-  - [Replicated TupleSpaces](https://github.com/jorgeflmendes/replicated-tuplespaces) - Java/gRPC tuple space with replicated operations.
-  - [World Cup Prediction ML](https://github.com/jorgeflmendes/worldcup-prediction-ml) - football forecasting and tournament simulation.
-  - [NLP Visual Lab](https://github.com/jorgeflmendes/nlp-visual-lab) - interactive browser walkthrough of NLP algorithms and models ([demo](https://jorgeflmendes.github.io/nlp-visual-lab/)).
-  - [Beyond Mars](https://github.com/jorgeflmendes/beyond-mars-assembly) - arcade game in assembly using interrupts and concurrent processes.
+- [Culinary Authorship Ensemble](https://github.com/jorgeflmendes/culinary-authorship-ensemble) - identifies recipe authors with 96.3% accuracy in five-fold cross-validation.
+- [NLP Visual Lab](https://github.com/jorgeflmendes/nlp-visual-lab) - step through Viterbi decoding, CKY parsing and neural models in the browser. [Demo](https://jorgeflmendes.github.io/nlp-visual-lab/)
+- [Pipe Mania Solver](https://github.com/jorgeflmendes/pipemania-solver) - combines constraint propagation with search to solve pipe puzzles.
+- [World Cup Prediction ML](https://github.com/jorgeflmendes/worldcup-prediction-ml) - forecasts football matches and simulates tournaments.
+
+</details>
+
+<details>
+  <summary><b>Systems, languages &amp; applications</b></summary>
+
+- [UDF Compiler](https://github.com/jorgeflmendes/udf-compiler) - a C++20 compiler with a Flex/Bison parser, type checker and code generator.
+- [Replicated TupleSpaces](https://github.com/jorgeflmendes/replicated-tuplespaces) - a Java and gRPC implementation of Linda tuple spaces with quorum-based removal.
+- [OpenTales](https://github.com/jorgeflmendes/opentales) - a scripting language and mixing engine for narrated audio and video.
+- [XXL Spreadsheet](https://github.com/jorgeflmendes/xxl-spreadsheet) - a Java spreadsheet engine that recalculates dependent cells when a value changes.
+- [Beyond Mars](https://github.com/jorgeflmendes/beyond-mars-assembly) - an arcade game written in assembly using interrupts and concurrent processes.
+
+</details>
+
+<details>
+  <summary><b>Network labs</b></summary>
+
+- [Authentication and accounting](https://github.com/jorgeflmendes/tacacs-8021x-aaa-lab) - TACACS+, RADIUS and 802.1X.
+- [IPsec and DMVPN](https://github.com/jorgeflmendes/ipsec-dmvpn-security-lab) - certificate authentication, key renewal and spoke-to-spoke tunnels.
+- [Cisco firewalls](https://github.com/jorgeflmendes/cisco-zbpf-firewall-dos-lab) - zone policies, NAT and flood mitigation.
+- [BGP/MPLS](https://github.com/jorgeflmendes/bgp-mpls-l3vpn-lab) - traffic isolation between tenants in a provider network.
+- [Container networking](https://github.com/jorgeflmendes/docker-network-containers-lab) - Linux namespaces, VXLAN and Docker overlays.
+
 </details>
 
 ## ~/toolkit
 
 <div align="center">
+  <p><b>Languages</b></p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cpython%2Ccpp%2Cc%2Crust%2Cts%2Creact%2Cnodejs%2Cwasm%2Cdocker%2Clinux%2Cgit%2Cpostgres%2Cmongodb%2Cpytorch%2Csklearn&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cpython%2Ccpp%2Cc%2Crust%2Cts%2Creact%2Cnodejs%2Cwasm%2Cdocker%2Clinux%2Cgit%2Cpostgres%2Cmongodb%2Cpytorch%2Csklearn&perline=8&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java,python,cpp,c,rust,ts,react,nodejs,wasm,docker,linux,git,postgres,mongodb,pytorch,sklearn&perline=8&theme=light" alt="Java, Python, C++, C, Rust, TypeScript, React, Node.js, WebAssembly, Docker, Linux, Git, PostgreSQL, MongoDB, PyTorch, and scikit-learn" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,cpp,c,java,python,ts&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,cpp,c,java,python,ts&theme=light" />
+    <img src="https://skillicons.dev/icons?i=rust,cpp,c,java,python,ts&theme=light" alt="Rust, C++, C, Java, Python, TypeScript" />
+  </picture>
+  <p><b>Web</b></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nodejs,wasm&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nodejs,wasm&theme=light" />
+    <img src="https://skillicons.dev/icons?i=react,nodejs,wasm&theme=light" alt="React, Node.js, WebAssembly" />
+  </picture>
+  <p><b>Machine learning</b></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,sklearn&theme=light" />
+    <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=light" alt="PyTorch, scikit-learn" />
+  </picture>
+  <p><b>Tools &amp; databases</b></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,docker,git,postgres,mongodb&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,docker,git,postgres,mongodb&theme=light" />
+    <img src="https://skillicons.dev/icons?i=linux,docker,git,postgres,mongodb&theme=light" alt="Linux, Docker, Git, PostgreSQL, MongoDB" />
   </picture>
 </div>
 

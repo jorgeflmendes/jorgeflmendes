@@ -30,15 +30,15 @@
 
     <g opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.27;0.32;0.62;0.67;0.95;1" dur="9s" repeatCount="indefinite" />
-      <text x="88" y="125" fill="#e6edf3" font-size="25">focus</text>
-      <text x="60" y="181" fill="#f0f6fc" font-size="34" font-weight="700">systems · security · applied AI</text>
-      <text x="60" y="225" fill="#8b949e" font-size="22">dependable by design, reproducible by default</text>
+      <text x="88" y="125" fill="#e6edf3" font-size="25">cat interests.txt</text>
+      <text x="60" y="181" fill="#f0f6fc" font-size="34" font-weight="700">distributed systems · security · applied ML</text>
+      <text x="60" y="225" fill="#8b949e" font-size="22">consensus protocols · network labs · game AI</text>
     </g>
 
     <g opacity="0">
       <animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.27;0.32;0.62;0.67;0.95;1" dur="9s" repeatCount="indefinite" />
-      <text x="88" y="125" fill="#e6edf3" font-size="25">build --reliable --reproducible</text>
-      <text x="60" y="181" fill="#22c55e" font-size="34" font-weight="700">status: ready</text>
+      <text x="88" y="125" fill="#e6edf3" font-size="25">ls ~/projects</text>
+      <text x="60" y="181" fill="#22c55e" font-size="34" font-weight="700">destrunfai/  depchain/  labfoundry/  opendraft/</text>
       <rect x="60" y="211" width="15" height="27" rx="2" fill="#22c55e">
         <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
       </rect>
