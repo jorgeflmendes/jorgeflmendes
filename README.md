@@ -23,7 +23,7 @@
 
 I'm finishing my MSc in Computer Science and Engineering at Instituto Superior Técnico.
 
-I work on distributed systems and network security. I also like building game agents. At least they play better than I do.
+I work on distributed systems, network security and applied machine learning. I also like building AI agents for games. At least they play better than I do.
 
 ## ~/selected-work
 
@@ -82,26 +82,26 @@ I work on distributed systems and network security. I also like building game ag
 <div align="center">
   <p><b>Languages</b></p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,cpp,c,java,python,ts&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,cpp,c,java,python,ts&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Ccpp%2Cc%2Cjava%2Cpython%2Cts&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Ccpp%2Cc%2Cjava%2Cpython%2Cts&theme=light" />
     <img src="https://skillicons.dev/icons?i=rust,cpp,c,java,python,ts&theme=light" alt="Rust, C++, C, Java, Python, TypeScript" />
   </picture>
   <p><b>Web</b></p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nodejs,wasm&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nodejs,wasm&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnodejs%2Cwasm&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnodejs%2Cwasm&theme=light" />
     <img src="https://skillicons.dev/icons?i=react,nodejs,wasm&theme=light" alt="React, Node.js, WebAssembly" />
   </picture>
   <p><b>Machine learning</b></p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,sklearn&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch%2Csklearn&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch%2Csklearn&theme=light" />
     <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=light" alt="PyTorch, scikit-learn" />
   </picture>
   <p><b>Tools &amp; databases</b></p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,docker,git,postgres,mongodb&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,docker,git,postgres,mongodb&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux%2Cdocker%2Cgit%2Cpostgres%2Cmongodb&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux%2Cdocker%2Cgit%2Cpostgres%2Cmongodb&theme=light" />
     <img src="https://skillicons.dev/icons?i=linux,docker,git,postgres,mongodb&theme=light" alt="Linux, Docker, Git, PostgreSQL, MongoDB" />
   </picture>
 </div>
