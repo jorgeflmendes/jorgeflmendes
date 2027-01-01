@@ -21,7 +21,7 @@
 
 ## ~/about
 
-I'm finishing my MSc in Computer Science and Engineering at Instituto Superior TÃ©cnico.
+I'm finishing my MSc in Computer Science and Engineering at Instituto Superior Técnico.
 
 I work on distributed systems, network security and applied machine learning. I also like building AI agents for games. At least they play better than I do.
 
@@ -30,7 +30,7 @@ I work on distributed systems, network security and applied machine learning. I 
 ### Machine learning & AI
 
 - [DestrunfAI](https://github.com/jorgeflmendes/destrunfai) - a Rust engine for Portuguese Sueca. The Human model ranked first by Elo among 24 agents in a [55,200-game tournament](https://github.com/jorgeflmendes/destrunfai/blob/main/results/full.md). [Live advisor](https://jorgeflmendes.github.io/destrunfai/)
-- [DuoMon](https://github.com/jorgeflmendes/duomon) - two agents share their intended moves in PokÃ©mon Showdown battles. They won 85% of 500 local battles with fixed ally teams and 69% of 500 with random ally teams.
+- [DuoMon](https://github.com/jorgeflmendes/duomon) - two agents share their intended moves in Pokémon Showdown battles. They won 85% of 500 local battles with fixed ally teams and 69% of 500 with random ally teams.
 - [Quintropy](https://github.com/jorgeflmendes/quintropy) - a Bayesian Wordle solver. It solved all 104 puzzles in the benchmark, averaging 3.08 guesses. [Demo](https://jorgeflmendes.github.io/quintropy/)
 
 ### Systems & tools
