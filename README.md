@@ -21,7 +21,7 @@
 
 ## ~/about
 
-I'm finishing my MSc in Computer Science and Engineering at Instituto Superior Técnico.
+I'm finishing my MSc in Computer Science and Engineering at Instituto Superior TÃ©cnico.
 
 I work on distributed systems, network security and applied machine learning. I also like building AI agents for games. At least they play better than I do.
 
@@ -30,7 +30,7 @@ I work on distributed systems, network security and applied machine learning. I 
 ### Machine learning & AI
 
 - [DestrunfAI](https://github.com/jorgeflmendes/destrunfai) - a Rust engine for Portuguese Sueca. The Human model ranked first by Elo among 24 agents in a [55,200-game tournament](https://github.com/jorgeflmendes/destrunfai/blob/main/results/full.md). [Live advisor](https://jorgeflmendes.github.io/destrunfai/)
-- [DuoMon](https://github.com/jorgeflmendes/duomon) - two agents share their intended moves in Pokémon Showdown battles. They won 85% of 500 local battles with fixed ally teams and 69% of 500 with random ally teams.
+- [DuoMon](https://github.com/jorgeflmendes/duomon) - two agents share their intended moves in PokÃ©mon Showdown battles. They won 85% of 500 local battles with fixed ally teams and 69% of 500 with random ally teams.
 - [Quintropy](https://github.com/jorgeflmendes/quintropy) - a Bayesian Wordle solver. It solved all 104 puzzles in the benchmark, averaging 3.08 guesses. [Demo](https://jorgeflmendes.github.io/quintropy/)
 
 ### Systems & tools
@@ -40,7 +40,7 @@ I work on distributed systems, network security and applied machine learning. I 
 
 ### Security & networks
 
-- [LabFoundry](https://github.com/jorgeflmendes/labfoundry) - runs real applications in GNS3 labs to generate realistic network traffic and exports packet captures for network forensics.
+- [LabFoundry](https://github.com/jorgeflmendes/labfoundry) - runs real applications in GNS3 labs to generate realistic network traffic and exports packet captures for network forensics. [Docs](https://jorgeflmendes.github.io/labfoundry/)
 - [Hackergram](https://github.com/jorgeflmendes/hackergram-web-security-lab) - a web security lab with two versions of the same application so you can test each vulnerability before and after the fix.
 
 ## ~/more-projects
@@ -69,11 +69,11 @@ I work on distributed systems, network security and applied machine learning. I 
 <details>
   <summary><b>Network labs</b></summary>
 
-- [Authentication and accounting](https://github.com/jorgeflmendes/tacacs-8021x-aaa-lab) - TACACS+, RADIUS and 802.1X.
-- [IPsec and DMVPN](https://github.com/jorgeflmendes/ipsec-dmvpn-security-lab) - certificate authentication, key renewal and spoke-to-spoke tunnels.
-- [Cisco firewalls](https://github.com/jorgeflmendes/cisco-zbpf-firewall-dos-lab) - zone policies, NAT and flood mitigation.
-- [BGP/MPLS](https://github.com/jorgeflmendes/bgp-mpls-l3vpn-lab) - traffic isolation between tenants in a provider network.
-- [Container networking](https://github.com/jorgeflmendes/docker-network-containers-lab) - Linux namespaces, VXLAN and Docker overlays.
+- [TACACS+ & 802.1X AAA](https://github.com/jorgeflmendes/tacacs-8021x-aaa-lab) - Cisco AAA device administration, RADIUS, and wired 802.1X.
+- [IPsec & DMVPN](https://github.com/jorgeflmendes/ipsec-dmvpn-security-lab) - IKEv1/IKEv2, certificate authentication, SA rekeying, and DMVPN Phase 3.
+- [Cisco ZBPF Firewall](https://github.com/jorgeflmendes/cisco-zbpf-firewall-dos-lab) - zone-based policies, NAT overload, and ICMP/SYN flood policing.
+- [BGP/MPLS L3VPN](https://github.com/jorgeflmendes/bgp-mpls-l3vpn-lab) - OSPF, LDP, VRFs, and MP-BGP VPNv4 multi-tenant isolation.
+- [Container Networking](https://github.com/jorgeflmendes/docker-network-containers-lab) - Linux IPIP namespaces, VLAN macvlan, VXLAN overlays, and Docker Swarm.
 
 </details>
 
